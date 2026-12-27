@@ -38,3 +38,9 @@ the arguments of any other attribute of the same group, such as `#TestWith`.
 It will not rename a method to a name another method of the file already uses,
 or that it cannot convert (`test_2fa`). And it only sees the file:
 `--filter` options in CI scripts need a manual update.
+
+## Testing
+
+Run the test suite:
+
+    composer test

@@ -1,0 +1,13 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Vendor;
+
+final class NoImportTest
+{
+    #[\PHPUnit\Framework\Attributes\Test]
+    public function it_needs_the_attribute_added(): void
+    {
+    }
+}
