@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ruleset
+    name="Respect Coding Standard"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="vendor/squizlabs/php_codesniffer/phpcs.xsd"
+>
+    <description>The Respect Coding Standard applied to this project.</description>
+
+    <file>src</file>
+    <file>tests</file>
+    <arg name="extensions" value="php"/>
+
+    <rule ref="src/Respect"/>
+</ruleset>

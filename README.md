@@ -44,3 +44,7 @@ or that it cannot convert (`test_2fa`). And it only sees the file:
 Run the test suite:
 
     composer test
+
+Run the coding standard on itself:
+
+    composer check
