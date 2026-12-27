@@ -14,7 +14,8 @@
         "php": "^8.5",
         "squizlabs/php_codesniffer": "^4.0",
         "dealerdirect/phpcodesniffer-composer-installer": "~v1.2",
-        "doctrine/coding-standard": "^14.0"
+        "doctrine/coding-standard": "^14.0",
+        "slevomat/coding-standard": "^8.23"
     },
     "config": {
         "allow-plugins": {

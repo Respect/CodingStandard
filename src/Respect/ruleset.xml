@@ -6,7 +6,13 @@
 >
     <description>The Respect coding standard.</description>
 
-    <rule ref="PSR1"/>
+    <!-- Method names must be in camel caps, except PHPUnit test methods
+         (marked with the PHPUnit #[Test] attribute), which must be in snake case.
+         PSR1.Methods.CamelCapsMethodName is excluded because it would not allow
+         the snake case of test method names. -->
+    <rule ref="PSR1">
+        <exclude name="PSR1.Methods.CamelCapsMethodName"/>
+    </rule>
     <rule ref="PSR2"/>
     <rule ref="PSR12"/>
     <rule ref="Doctrine">
@@ -28,7 +34,7 @@
             <property name="spacing" value="0"/>
         </properties>
     </rule>
-    <rule ref="Generic.NamingConventions.CamelCapsFunctionName"/>
+    <rule ref="Respect.Methods.CamelCapsFunctionName"/>
     <rule ref="Generic.WhiteSpace.ArbitraryParenthesesSpacing"/>
     <rule ref="PEAR.WhiteSpace.ObjectOperatorIndent"/>
     <rule ref="SlevomatCodingStandard.Arrays.DisallowImplicitArrayCreation"/>
