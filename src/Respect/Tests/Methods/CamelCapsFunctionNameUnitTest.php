@@ -38,6 +38,7 @@ final class CamelCapsFunctionNameUnitTest extends AbstractSniffTestCase
                     94 => 1,
                     98 => 1,
                     103 => 1,
+                    140 => 1,
                 ];
 
             case 'CamelCapsFunctionNameUnitTest.1.inc':

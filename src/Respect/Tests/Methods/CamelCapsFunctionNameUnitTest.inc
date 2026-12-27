@@ -122,3 +122,22 @@ final class SomeComponent
     {
     }
 }
+
+$anonymous = new class {
+    #[Test]
+    public function it_works_in_anonymous_classes(): void
+    {
+    }
+
+    public function isValid(): void
+    {
+    }
+
+    public function testConnection(): void
+    {
+    }
+
+    public function some_helper(): void
+    {
+    }
+};

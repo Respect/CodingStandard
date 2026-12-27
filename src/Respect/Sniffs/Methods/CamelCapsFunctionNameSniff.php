@@ -263,6 +263,10 @@ class CamelCapsFunctionNameSniff extends GenericCamelCaps
 
     private function isTestClass(File $phpcsFile, int $currScope): bool
     {
+        if ($phpcsFile->getTokens()[$currScope]['code'] === T_ANON_CLASS) {
+            return false;
+        }
+
         return str_ends_with(strtolower((string) $phpcsFile->getDeclarationName($currScope)), 'test');
     }
 
